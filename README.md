@@ -35,6 +35,10 @@ Community and contribution guidance lives in:
 - [.github/CONTRIBUTING.md](/./synthetic-local/root-2a28eee399/.github/CONTRIBUTING.md)
 - [.github/SECURITY.md](/./synthetic-local/root-2a28eee399/.github/SECURITY.md)
 - [.github/CODE_OF_CONDUCT.md](/./synthetic-local/root-2a28eee399/.github/CODE_OF_CONDUCT.md)
+- [docs/LICENSING_POLICY.md](/./synthetic-local/root-2a28eee399/docs/LICENSING_POLICY.md)
+- [docs/DCO_CLA_POLICY.md](/./synthetic-local/root-2a28eee399/docs/DCO_CLA_POLICY.md)
+- [docs/AI_USAGE_DISCLOSURE.md](/./synthetic-local/root-2a28eee399/docs/AI_USAGE_DISCLOSURE.md)
+- [docs/DATA_CLASSIFICATION.md](/./synthetic-local/root-2a28eee399/docs/DATA_CLASSIFICATION.md)
 
 ## Artifact Layout
 
