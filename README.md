@@ -1,5 +1,11 @@
 # Holographic Data Tool
 
+## Before running a check
+
+Start with [Projects](#projects) to locate the CLI and [Commands](#commands) for examples. Match the artifact, manifest and any sidecars to the same revision. Read [Temporal exit codes](#temporal-exit-codes) before interpreting a comparison.
+
+A successful validation tells you which checks the supplied artifact passed. It cannot establish the truth of the depicted event or the authority of the person supplying it. The March milestone notes describe that release's scope. The research plans below are separate from the supported commands.
+
 The Holographic Data Tool (HDT) is a Windows-first CLI for creating, validating, and inspecting `.hopng` artifacts. Phase 1 and Phase 2 are implemented as stable artifact and relational baselines. Phase 3 Milestones 1 through 3 now form the approved single-clock temporal release baseline as of March 30, 2026: deterministic manifests, lawful sidecars, Ed25519 trust material, Prime-safe inspection, relational universes, governed merge derivation, temporal state summaries, widened-horizon diagnostics, committed temporal reference pairs, and governed cross-artifact phase-stack comparison.
 
 ## Projects
@@ -121,7 +127,7 @@ The Phase 4 smoke scripts create lawful and unlawful support-only engram entry a
 
 ## Current Development Lane
 
-The current admitted main lane is post-release maintenance of the approved Phase 3 single-clock `.hopng` temporal surface, executable Phase 4 entry scaffolding through validator-first engram support work, and validator-first promotion prep for the deferred Milestone 4 research lane. The future `.hogif` and heterochronous continuity track remains doctrine-first and validator-first rather than container-first.
+The March 2026 development plan covers post-release maintenance of the approved Phase 3 single-clock `.hopng` temporal surface, executable Phase 4 entry scaffolding through validator-first engram support work, and validator-first promotion prep for the deferred Milestone 4 research lane. The future `.hogif` and heterochronous continuity track remains doctrine-first and validator-first rather than container-first.
 
 See [docs/DEVELOPMENT_PATH.md](docs/DEVELOPMENT_PATH.md) for the full lane model, promotion rules, and repo-wide execution path.
 See [docs/INTERLACED_MILESTONE_MAPPING.md](docs/INTERLACED_MILESTONE_MAPPING.md) for the current milestone read when HDT is evaluated inside the wider `OAN Tech Stack` / `Documentation Repo` / `GNOMERONACORDE` split.
@@ -130,7 +136,7 @@ See [docs/HDT_AUTOMATION_STEWARD_LOOP.md](docs/HDT_AUTOMATION_STEWARD_LOOP.md) f
 
 ## Stack Alignment
 
-As of March 31, 2026, this repo should be read inside the broader OAN build interlace recorded in `Documentation Repo/architecture/oan-tech-stack-build-interlace-summary.md`.
+As of March 31, 2026, the design was discussed as part of the broader OAN stack. The public CLI examples above stand on their own.
 
 That split is:
 
