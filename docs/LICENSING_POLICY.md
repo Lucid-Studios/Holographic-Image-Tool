@@ -2,7 +2,7 @@
 
 ## Current Repository License Position
 
-Until Lucid Technologies adds an explicit top-level `LICENSE` file, this repository should be treated as **all rights reserved** except where law provides otherwise. Contributors and downstream users must not assume an open-source license exists merely because the repository is visible on GitHub.
+The [MIT License](../LICENSE) covers the project software. Retain third-party notices and review separate rights for datasets and other assets.
 
 ## Lucid Technologies Rule
 
