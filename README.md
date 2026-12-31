@@ -226,3 +226,8 @@ For the planned morphism law that governs which transformations may act on ident
 For the broader doctrine tying identity continuity, telos, cryptographic authority, evidence carriers, and privacy posture together, see [docs/HONEST_SUBSTRATE_PRINCIPLES.md](docs/HONEST_SUBSTRATE_PRINCIPLES.md).
 
 For typed evidentiary artifact classes and layer-carrier guidance, see [docs/CAPTURE_PROFILES.md](docs/CAPTURE_PROFILES.md).
+
+
+## Software release policy
+
+Lucid Studios publishes its software under the [MIT License](LICENSE). Separately licensed material retains its own notices.
